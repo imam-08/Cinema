@@ -1,0 +1,153 @@
+#affichage {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #151212;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+#affichage h1 {
+    color: rgb(255, 255, 255);
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+#affichage .message-bienvenue {
+    color: rgb(216, 216, 216);
+    font-size: 1.1rem;
+    text-align: center;
+    margin-top: -35px;
+    margin-bottom: 60px;
+}
+
+#liste-films {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.affichage-film {
+    display: block;
+    background-color: #085b00c0;
+    padding: 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: 1s;
+}
+
+.affichage-film img {
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+}
+
+.affichage-film h2 {
+    color: rgb(216, 216, 216);
+    font-size: 1.2rem;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.affichage-film p {
+    color: rgb(216, 216, 216);
+    text-align: center;
+    font-size: 0.95rem;
+    border-radius: 3px;
+}
+
+.affichage-film .texte-film {
+    display: block;
+    color: rgb(216, 216, 216);
+    text-align: center;
+    padding: 12px;
+    border-radius: 10px;
+    margin-top: 20px;
+    font-size: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+#bouton-plus {
+    display: block;
+    margin: 40px auto;
+    padding: 12px 30px;
+    background-color: #085b00c0;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.affichage-film:hover {
+    background-color: #151212;
+    transform: scale(1.03);
+}
+
+#bouton-plus:hover {
+    background-color: #054001a9;
+    transform: scale(1.1);
+    transition: 1s;
+}
+
+.logo-cinema {
+    position: absolute;
+    top: 25px;
+    right: 30px;
+    width: 45px;
+    height: 45px;
+    padding: 10px;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 10px;
+    background-color: #085b0030;
+    box-sizing: content-box;
+}
+@media screen and (max-width: 1024px) {
+    #liste-films {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .logo-cinema {
+        top: 20px;
+        right: 20px;
+        width: 35px;
+        height: 35px;
+        padding: 8px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    #liste-films {
+        grid-template-columns: 1fr;
+    }
+
+    #affichage {
+        padding: 20px 15px;
+    }
+
+    #affichage h1 {
+        font-size: 1.8rem;
+        margin-bottom: 30px;
+        padding: 45px 10px 0;
+        font-size: 1.6rem;
+    }
+
+    .affichage-film img {
+        height: 350px;
+    }
+
+    #bouton-plus {
+        width: 80%;
+        padding: 15px;
+        font-size: 1.1rem;
+    }
+
+    .logo-cinema {
+        top: 12px;
+        right: 15px;
+        width: 28px;
+        height: 28px;
+        padding: 6px;
+    }
+}
