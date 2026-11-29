@@ -11,3 +11,8 @@ export async function rechercheDeFilmParTitre(titre) {
     const resultat = await reponse.json();
     return resultat;
 }
+export async function rechercheDeFilmParId(id) {
+    const reponse = await fetch(`https://www.omdbapi.com/?apiKey=${cle_api}&i=${id}&plot=full`);
+    const resultat = await reponse.json();
+    return resultat;
+}

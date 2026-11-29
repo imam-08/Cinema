@@ -1,0 +1,87 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #151212;
+    font-family: Arial, sans-serif;
+}
+
+.navigation {
+    background-color: #085b00c0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    padding: 20px;
+    margin: 30px;
+    border-radius: 9px;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.5rem;
+    border: 1px solid #ffffff53;
+    border-radius: 9px;
+    padding: 7px;
+}
+
+#erreur-404 {
+    min-height: 65vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
+
+#erreur-404 h1 {
+    color: #168500;
+    font-size: 9rem;
+    margin: 0;
+}
+
+#erreur-404 h2 {
+    font-size: 2rem;
+}
+
+#erreur-404 p {
+    color: #cccccc;
+    font-size: 1.1rem;
+}
+
+.bouton-accueil {
+    margin-top: 25px;
+    padding: 14px 25px;
+    background-color: #085b00c0;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.bouton-accueil:hover {
+    background-color: #168500;
+}
+
+@media screen and (max-width: 600px) {
+    .navigation {
+        gap: 20px;
+        margin: 15px;
+    }
+
+    .navigation a {
+        font-size: 1.1rem;
+    }
+
+    #erreur-404 h1 {
+        font-size: 5rem;
+    }
+
+    #erreur-404 h2 {
+        font-size: 1.4rem;
+    }
+}
