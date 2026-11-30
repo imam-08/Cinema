@@ -35,12 +35,12 @@ async function afficherDetailsDuFilm() {
         <div class="informations-film">
             <h1>${film.Title}</h1>
             <p class="annee-film">${film.Year} | ${film.Runtime}</p>
-            <p><strong>Genre :</strong> ${film.Genre}</p>
-            <p><strong>Réalisateur :</strong> ${film.Director}</p>
-            <p><strong>Acteurs :</strong> ${film.Actors}</p>
-            <p><strong>Scénariste :</strong> ${film.Writer}</p>
-            <p><strong>Note du film :</strong> ${film.imdbRating}/10</p>
-            <p><strong>Sortie du film :</strong> ${formaterDateDVD(film.DVD)}</p>
+            <p>Genre : ${film.Genre}</p>
+            <p>Réalisateur : ${film.Director}</p>
+            <p>Acteurs : ${film.Actors}</p>
+            <p>Scénariste : ${film.Writer}</p>
+            <p>Note du film : ${film.imdbRating}/10</p>
+            <p>Sortie du film : ${formaterDateDVD(film.Released)}</p>
             <h2>Déscription</h2>
             <p class="synopsis-film">${film.Plot}</p>
         </div>
